@@ -20,7 +20,7 @@ Priorities reset to their base values after I/O. Resources still held by a termi
 | File | Purpose |
 | --- | --- |
 | scheduler.py | Input parser, process model, scheduler, resource management, and final reports. |
-| innn.txt | Supplied five-process workload with two resource types. |
+| workload.txt | Supplied five-process workload with two resource types. |
 
 ## Run
 
@@ -30,7 +30,7 @@ Requires Python 3.7 or newer. Uses only the Python standard library.
 python scheduler.py
 ```
 
-Run from the repository root so the simulator can find `innn.txt`. Edit that file to change the workload.
+Run from the repository root so the simulator can find `workload.txt`. Edit that file to change the workload.
 
 ## Input format
 

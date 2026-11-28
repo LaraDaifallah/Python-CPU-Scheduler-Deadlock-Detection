@@ -429,7 +429,7 @@ class Scheduler:
 
 
 def main():
-    INPUT_FILE = "innn.txt"
+    INPUT_FILE = "workload.txt"
     try:
         print(f"Reading input from '{INPUT_FILE}'...")
         with open(INPUT_FILE, "r", encoding="utf-8") as f:
